@@ -6,7 +6,8 @@ Personal engineering site for Chris Dabel, data engineer/architect.
 
 A professional hub whose primary subject is data-architecture work. It should
 give a holistic picture of an engineer/architect/builder, not a developer-only
-portfolio. The site supports an active job search.
+portfolio. It supported a job search through October 2026; since 2026-11-09
+Chris leads the data function at BlueBanc, and the site is a professional hub.
 
 ## Domain and DNS
 
@@ -68,6 +69,16 @@ portfolio. The site supports an active job search.
 ### Pending
 
 As of 2026-10-23, end of day. The site is live and complete enough to share.
+
+BlueBanc, added 2026-12-09. The company's own spelling is BlueBanc. Public on
+the site: the company's own description from bluebanc.com, the AWS lakehouse
+stack (S3, Glue, Athena, MWAA, QuickSight) on Iceberg v2, Metabase over RDS
+Postgres as the reporting layer being outgrown, MongoDB Atlas as the backend,
+the Snowflake-versus-Athena evaluation, and upcoming bank and processor
+migrations in general terms. Kept off: the consulting partner's name, banking
+and processor partner names, funding-rail specifics, data volume, internal
+tooling, and any judgment of the inherited work beyond "lightly used". Title
+on the timeline is taken from the Bluebanc-tailored resume; confirm.
 
 Chris's items:
 

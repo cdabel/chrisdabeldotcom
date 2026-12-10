@@ -4,6 +4,7 @@ export type Role = { org: string; title: string; period: string; note?: string }
 // can attach each role's accomplishments. `note` is a one-line fallback for
 // roles that have no entry of their own.
 export const roles: Role[] = [
+  { org: 'BlueBanc', title: 'Founding Senior Data Engineer', period: 'Nov 2026 to present' },
   { org: 'Finally', title: 'Founding Senior Data Engineer', period: 'Jul 2025 to Sep 2026' },
   {
     org: 'The Lifetime Value Co.',

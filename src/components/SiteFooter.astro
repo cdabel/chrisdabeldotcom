@@ -7,12 +7,12 @@ interface Props {
 const { variant = 'minimal' } = Astro.props;
 ---
 
-<footer class:list={['site-footer', variant]}>
+<footer class:list={['site-footer', variant]} aria-label="Contact">
   <div class="inner">
     <div class="frame">
       <img
         src="/headshot-cv-lg.webp"
-        alt="Chris Dabel"
+        alt="Portrait of Chris Dabel, smiling, in a white shirt"
         width="800"
         height="800"
         loading="lazy"

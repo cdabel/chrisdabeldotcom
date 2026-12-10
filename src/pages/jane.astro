@@ -44,11 +44,14 @@ import Disclosure from '../components/Disclosure.astro';
         </dd>
       </div>
       <div>
-        <dt>Post-processing through SageMaker</dt>
+        <dt>Post-training re-ranks</dt>
         <dd>
-          Model output came back through SageMaker for post-processing in
-          the same DAG family, so training and scoring shared one
-          orchestration path and one set of alerts.
+          Model output came back through SageMaker into a post-training step
+          that re-ranked the product and deal lists the model had scored, so
+          what reached the email and the product surfaces was an ordered,
+          shopper-ready list rather than raw scores. Training and re-ranking
+          ran in the same DAG family, with one orchestration path and one set
+          of alerts.
         </dd>
       </div>
       <div>
@@ -84,8 +87,11 @@ import Disclosure from '../components/Disclosure.astro';
     <h2 id="around">Around it</h2>
     <ul>
       <li>
-        Two critical SSIS workbooks migrated into Python pipelines in
-        Airflow, and about a dozen more DAGs built alongside them.
+        A lift-and-shift migration of the SQL Server Integration Services
+        estate into Airflow: two business-critical workbooks rebuilt as Python
+        DAGs first, then about a dozen more, with custom Airflow operators
+        written for the EMR, SageMaker, and Redshift steps the stock ones did
+        not cover.
       </li>
       <li>
         Airflow subject-matter expert for the team: runbooks, data

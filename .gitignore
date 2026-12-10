@@ -24,3 +24,6 @@ npm-debug.log*
 crash.log
 *.tfvars
 !*.auto.tfvars.example
+
+# Private working notes
+notes/

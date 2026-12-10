@@ -1,8 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
+import SiteFooter from '../components/SiteFooter.astro';
 ---
 
-<Base title="Chris Dabel" person>
+<Base title="Chris Dabel" person footer="none">
   <div class="head">
     <img class="headshot" src="/headshot.webp" alt="Chris Dabel" width="600" height="600" loading="eager" decoding="async" />
     <h1>Chris Dabel</h1>
@@ -120,28 +121,7 @@ import Base from '../layouts/Base.astro';
     </ul>
   </section>
 
-  <footer class="sign-off">
-    <div class="frame">
-      <img src="/headshot-cv-lg.webp" alt="Chris Dabel" width="800" height="800" loading="lazy" decoding="async" />
-    </div>
-    <div class="sign-off-text">
-      <p class="hello">Say hello.</p>
-      <p>
-        I answer email, and I am easy to find on LinkedIn. If you are building
-        a data platform, moving one, or deciding what it should run on, I would
-        like to hear about it.
-      </p>
-      <ul class="contact">
-        <li><a href="mailto:cdabel@gmail.com">cdabel@gmail.com</a></li>
-        <li><a href="https://www.linkedin.com/in/chrisdabel" rel="me">LinkedIn</a></li>
-        <li><a href="https://github.com/cdabel" rel="me">GitHub</a></li>
-      </ul>
-      <p class="colophon">
-        Built with Claude Code. Young Serif and IBM Plex Sans. Source
-        on <a href="https://github.com/cdabel/chrisdabeldotcom">GitHub</a>.
-      </p>
-    </div>
-  </footer>
+  <SiteFooter variant="full" />
 </Base>
 
 <style>
@@ -171,43 +151,4 @@ import Base from '../layouts/Base.astro';
   .elsewhere > li > a:hover { text-decoration: underline; }
   .elsewhere span { color: var(--muted); }
 
-  .sign-off {
-    margin-top: 4.5rem;
-    padding-top: 3rem;
-    border-top: 1px solid var(--rule);
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 2rem;
-    align-items: center;
-  }
-  @media (min-width: 600px) { .sign-off { grid-template-columns: 15rem 1fr; gap: 2.5rem; } }
-  .frame { position: relative; width: 15rem; max-width: 100%; aspect-ratio: 1; }
-  .frame::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    border-radius: 22px;
-    border: 2px solid var(--accent);
-    transform: translate(10px, 10px);
-  }
-  .frame img {
-    position: relative;
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    border-radius: 22px;
-    box-shadow: 0 18px 40px -22px rgba(0, 0, 0, 0.45);
-  }
-  .hello {
-    font-family: var(--display);
-    font-size: 2.25rem;
-    line-height: 1.05;
-    letter-spacing: -0.01em;
-    margin: 0 0 0.75rem;
-  }
-  .sign-off-text p { margin-bottom: 0.9rem; }
-  .contact { list-style: none; padding: 0; margin: 0 0 1.25rem; display: flex; flex-wrap: wrap; gap: 0.4rem 1.5rem; }
-  .contact a { font-weight: 500; }
-  .colophon { color: var(--muted); font-size: 0.9rem; margin: 0; }
 </style>
